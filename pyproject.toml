@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blog-fetch"
+version = "0.1.0"
+description = "Discover and batch-fetch a whole blog as clean Markdown."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "blog-fetch" }]
+dependencies = [
+    "trafilatura>=1.12",
+    "readability-lxml>=0.8.1",
+    "markdownify>=0.11",
+    "feedparser>=6.0",
+    "lxml>=5.0",
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "python-slugify>=8.0",
+]
+
+[project.scripts]
+blog-fetch = "blog_fetch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["blog_fetch*"]

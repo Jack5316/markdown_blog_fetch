@@ -1,0 +1,8 @@
+trafilatura>=1.12
+readability-lxml>=0.8.1
+markdownify>=0.11
+feedparser>=6.0
+lxml>=5.0
+requests>=2.31
+beautifulsoup4>=4.12
+python-slugify>=8.0
